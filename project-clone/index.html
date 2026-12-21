@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="JEJEMETHOD — TikTok 1080p high-bitrate ingestion bypass" />
+  <title>JEJEMETHOD</title>
+  <link rel="shortcut icon" href="assets/favicon-white.ico" type="image/x-icon" />
+  <link rel="icon" href="assets/favicon-white.ico" sizes="32x32" type="image/x-icon" />
+  <link rel="preload" href="assets/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!--
+    Drop this folder onto the other site and open index.html.
+    Checkout posts to /api/pay and /api/redeem at the site root.
+    Copy the api/ folder there and set KHQR_API_KEY, SUPABASE_URL,
+    and SUPABASE_SERVICE_ROLE_KEY (see .env.example).
+    The card below is the home-page entry. Point its href at this page
+    if the other site keeps the card and the full page apart.
+  -->
+  <div class="background" aria-hidden="true">
+    <video src="assets/background.mp4" muted loop playsinline preload="auto" autoplay></video>
+  </div>
+
+  <main class="page">
+    <section class="project-page reveal is-visible" id="project">
+      <header class="project-page-head">
+        <span class="project-kicker">Project</span>
+        <h2 class="project-page-title">JEJE<span class="text-gradient">METHOD</span></h2>
+        <p class="project-page-desc">TikTok 1080p high-bitrate ingestion bypass. Finished uploads keep their full quality.</p>
+      </header>
+
+      <div class="project-hero glass">
+        <div class="project-hero-main">
+          <span class="project-hero-icon" aria-hidden="true">
+            <img src="assets/JEJEMETHOD.png" alt="" />
+          </span>
+          <div class="project-hero-copy">
+            <span class="project-badge">v1.0.5 · Stable</span>
+            <h3 class="project-hero-title">JEJEMETHOD</h3>
+            <p class="project-hero-meta">Windows</p>
+          </div>
+        </div>
+
+        <div class="project-hero-action">
+          <a class="download-btn" id="downloadBtn" href="./assets/JejeMethod.exe?v=106" data-download-url="./assets/JejeMethod.exe?v=106" download="JejeMethod.exe" aria-label="Download JEJEMETHOD">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Download</span>
+          </a>
+          <a class="download-btn download-btn--discord" href="https://discord.gg/H2hyECaDXA" target="_blank" rel="noopener noreferrer" aria-label="Join the JEJEMETHOD Discord server">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.291.074.074 0 0 1 .078-.011c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" fill="currentColor" />
+            </svg>
+            <span>Join Discord</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="plans-head">
+        <h3 class="plans-title">Plans</h3>
+      </div>
+
+      <div class="plans" aria-label="JEJEMETHOD plans">
+        <div class="plan glass">
+          <span class="plan-top">
+            <span class="plan-name">Free</span>
+          </span>
+          <span class="plan-price">Free</span>
+          <span class="plan-features">
+            <span>20 credits / week</span>
+            <span>Community support</span>
+          </span>
+          <button class="plan-cta" type="button" data-action="download">Start Free</button>
+        </div>
+
+        <div class="plan plan--featured glass">
+          <span class="plan-badge">Most Picked</span>
+          <span class="plan-top">
+            <span class="plan-name">Premium</span>
+          </span>
+          <span class="plan-price">$4.99<small>/month</small></span>
+          <span class="plan-features">
+            <span>Unlimited credits / month</span>
+            <span>Priority support</span>
+            <span>Premium badge in community</span>
+          </span>
+          <button class="plan-cta" type="button" data-action="pay" data-plan="Premium" data-amount="4.99" data-period="/month">Get Premium</button>
+        </div>
+
+        <div class="plan glass">
+          <span class="plan-top">
+            <span class="plan-name">Plus</span>
+          </span>
+          <span class="plan-price">$2<small>/month</small></span>
+          <span class="plan-features">
+            <span>200 credits / month</span>
+            <span>Any device</span>
+            <span>Priority support</span>
+          </span>
+          <button class="plan-cta" type="button" data-action="pay" data-plan="Plus" data-amount="2" data-period="/month">Get Plus</button>
+        </div>
+      </div>
+
+      <div class="topup glass" aria-label="Top up credits">
+        <div class="topup-copy">
+          <p class="topup-kicker">No plan needed</p>
+          <h3 class="topup-title">Top up credits</h3>
+          <p class="topup-sub">Buy credits only. <strong>100 credits = $1</strong>. Redeem in the app.</p>
+        </div>
+        <div class="topup-form">
+          <label class="topup-field" for="topupCredits">
+            <span class="topup-label">Credits</span>
+            <div class="topup-input-wrap">
+              <input class="topup-input" id="topupCredits" type="number" min="100" max="50000" step="100" value="500" inputmode="numeric" />
+              <span class="topup-suffix">credits</span>
+            </div>
+          </label>
+          <div class="topup-total">
+            <span class="topup-label">Total</span>
+            <span class="topup-price" id="topupPrice">$5.00</span>
+          </div>
+          <button class="plan-cta topup-buy" id="topupBuy" type="button">Buy credits</button>
+        </div>
+        <p class="topup-note" id="topupNote">500 credits for $5.00</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="pay-modal" id="payModal" aria-hidden="true">
+    <div class="pay-backdrop" data-pay-close></div>
+    <div class="pay-card glass" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+      <button class="pay-close" id="payClose" type="button" aria-label="Close checkout">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+      </button>
+      <span class="pay-kicker">Checkout · KHQR</span>
+      <h2 class="pay-title" id="payTitle">Plus</h2>
+      <p class="pay-amount"><span id="payAmount">$2</span><small id="payPeriod">/month</small></p>
+
+      <div class="pay-qr-wrap" id="payQrWrap">
+        <img class="pay-qr" id="payQr" alt="KHQR code to scan" />
+        <span class="pay-loading" id="payLoading">Generating QR…</span>
+      </div>
+
+      <div class="pay-success" id="paySuccess" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </div>
+
+      <p class="pay-status" id="payStatus">Scan with ABA or Bakong</p>
+      <p class="pay-timer" id="payTimer"></p>
+
+      <div class="redeem" id="payRedeem" hidden>
+        <span class="redeem-label">Your redeem code</span>
+        <div class="redeem-row">
+          <code class="redeem-code" id="redeemCode">—</code>
+          <button class="redeem-copy" id="redeemCopy" type="button" disabled>Copy</button>
+        </div>
+        <p class="redeem-note" id="redeemNote">Any device · activate once</p>
+      </div>
+
+      <div class="pay-actions">
+        <a class="pay-checkout" id="payCheckout" href="#" target="_blank" rel="noopener noreferrer" hidden>Open checkout page</a>
+        <button class="pay-retry" id="payRetry" type="button" hidden>Generate new QR</button>
+        <button class="download-btn pay-download" id="payDownload" type="button" hidden>Download</button>
+        <button class="receipt-btn" id="payReceipt" type="button" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          Download receipt
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
